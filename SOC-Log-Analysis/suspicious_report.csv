@@ -1,0 +1,7 @@
+type,username,ip,count,severity
+Successful Login After Failures,user2,192.168.1.20,4,High
+Successful Login After Failures,user5,192.168.1.50,4,High
+Repeated Failed Logins from IP,Multiple/Unknown,192.168.1.20,4,High
+Repeated Failed Logins from IP,Multiple/Unknown,192.168.1.50,4,High
+Repeated Failed Login for User,user2,Multiple/Unknown,4,Medium
+Repeated Failed Login for User,user5,Multiple/Unknown,4,Medium
